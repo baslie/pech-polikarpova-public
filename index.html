@@ -551,6 +551,9 @@
   }
   .lead-close:hover { color: var(--accent); }
   .lead-form { display: flex; flex-direction: column; gap: 14px; }
+  /* авторский display перебивает UA-правило [hidden]{display:none} — возвращаем его явно,
+     иначе после отправки форма остаётся на экране рядом с сообщением об успехе */
+  .lead-form[hidden] { display: none; }
   .lead-form label > span {
     display: block; margin-bottom: 5px;
     font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.04em;
