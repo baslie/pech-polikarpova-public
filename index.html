@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-anim">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Печь Поликарпова — печь длительного горения с разделённой топкой</title>
+<meta name="description" content="Стальная печь длительного горения с разделённой топкой: закладка горит в два этапа, на 40–50 % дольше, без перекрытия воздуха. Сталь 4 мм, огнеупорное стекло в комплекте, 21 000 ₽. Производство в Томске, отправка по всей России.">
+<!-- Портфолио-копия: страница закрыта от индексации, чтобы не конкурировать в выдаче с боевым сайтом заказчика -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://roman-purtow.ru/pech-polikarpova-public/">
+<meta name="theme-color" content="#f6f1e6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Печь Поликарпова">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://roman-purtow.ru/pech-polikarpova-public/">
+<meta property="og:title" content="Печь Поликарпова — печь длительного горения с разделённой топкой">
+<meta property="og:description" content="Закладка горит в два этапа, на 40–50 % дольше обычной. Сталь 4 мм, огнеупорное стекло в комплекте, 21 000 ₽. Производство в Томске, отправка по всей России.">
+<meta property="og:image" content="https://roman-purtow.ru/pech-polikarpova-public/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Стальная печь Поликарпова с открытой топкой: горят дрова по обе стороны перегородки-эжектора, слева красная ручка дверцы">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/russo-one-v18-cyrillic_latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/golos-text-v7-cyrillic_latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/vendor/glightbox/glightbox.min.css">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  /* Токены, шрифты, reset, «зерно», .wrap, a/:focus-visible, типографика заголовков, шапка-контейнер, .wordmark и подвал — в assets/css/base.css */
+
+  /* размер и интерлиньяж корпуса специфичны для лендинга (у политики — свои) */
+  body { font-size: 18px; line-height: 1.65; }
+
+  img { display: block; max-width: 100%; height: auto; }
+  .photo { filter: var(--photo-filter); border-radius: var(--r-l); }
+  /* обёртка фото для лайтбокса: полный кадр по клику */
+  .shot-link { display: block; height: 100%; cursor: zoom-in; }
+
+  /* базовая типографика заголовков — в base.css; здесь только интерлиньяж и размер */
+  h1, h2, h3 { line-height: 1.16; }
+  h2 { font-size: clamp(1.7rem, 3vw, 2.35rem); }
+  p  { color: var(--ink-soft); max-width: 62ch; }
+
+  /* ============ Кнопки ============ */
+  .btn {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0.95em 1.8em;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 1.02rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    border: 2px solid transparent;
+    border-radius: var(--r-s);
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); color: var(--on-accent); }
+  .btn-primary:hover { background: var(--accent-down); }
+  .btn-ghost { border-color: var(--ink); color: var(--ink); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  /* вторая строка кнопки: мелкая подпись обычным шрифтом, без капса */
+  .btn-note {
+    display: block;
+    margin-top: 3px;
+    font-family: var(--body);
+    font-size: 0.8em;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    white-space: normal;
+    opacity: 0.9;
+  }
+
+  /* ============ Теги применения: пилюли ============ */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .tags li {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.3em 0.95em;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+
+  /* ============ Шапка (контейнер, .wrap и .wordmark — в base.css) ============ */
+  .site-nav { display: flex; align-items: center; gap: 24px; }
+  .site-nav a { text-decoration: none; font-size: 1rem; color: var(--ink-soft); }
+  .site-nav a:hover { color: var(--accent); }
+  /* ВК + телефон: важные элементы, сгруппированы вплотную, без разделителя */
+  .nav-contacts { display: inline-flex; align-items: center; gap: 14px; }
+  /* ВК-иконка: на десктопе только глиф, подпись скрыта */
+  .nav-vk { display: inline-flex; align-items: center; color: var(--ink-soft); }
+  .nav-vk-label { display: none; }
+  .nav-phone {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-weight: 600; color: var(--ink);
+  }
+  .nav-phone svg { color: var(--accent); flex-shrink: 0; }
+  .nav-phone:hover { color: var(--accent); }
+  .nav-toggle { display: none; }
+
+  @media (max-width: 1140px) {
+    .nav-toggle {
+      display: flex; flex-direction: column; justify-content: center; gap: 5px;
+      width: 44px; height: 44px; padding: 10px;
+      background: none; border: none; cursor: pointer;
+    }
+    .nav-toggle span { display: block; height: 2px; background: var(--ink); border-radius: 999px; }
+    .site-nav {
+      display: none;
+      position: absolute; left: 0; right: 0; top: var(--header-h);
+      flex-direction: column; align-items: stretch; gap: 0;
+      background: var(--bg); border-bottom: 1px solid var(--line);
+      padding: 8px 20px 16px;
+    }
+    .site-nav.open { display: flex; }
+    .site-nav a { padding: 12px 0; font-size: 1.1rem; }
+    /* в выпадающем меню ВК и телефон — обычные строки с иконкой и подписью */
+    .nav-contacts { flex-direction: column; align-items: stretch; gap: 0; }
+    .nav-vk { gap: 10px; }
+    .nav-vk-label { display: inline; }
+    .nav-phone {
+      gap: 10px;
+      border-top: 1px solid var(--line); margin-top: 4px;
+    }
+  }
+
+  /* ============ Секции: общий ритм ============ */
+  section { padding-block: 64px; }
+  @media (min-width: 768px) { section { padding-block: 104px; } }
+
+  /* ============ 1. Герой: сплит, фото уходит в правый край экрана ============ */
+  .hero { padding-block: 0; }
+  .hero-grid {
+    display: grid; grid-template-columns: 1fr; gap: 28px;
+    align-items: center;
+  }
+  @media (min-width: 900px) {
+    .hero-grid {
+      grid-template-columns: 1.14fr 0.86fr;
+      gap: 64px;
+      min-height: calc(100dvh - var(--header-h) - 110px);
+    }
+  }
+  .hero-copy { padding-block: 40px 8px; }
+  @media (min-width: 900px) { .hero-copy { padding-block: 48px; } }
+  .hero h1 {
+    font-size: clamp(1.85rem, 2.9vw, 2.6rem);
+    line-height: 1.18;
+    margin-bottom: 24px;
+  }
+  .hero-sub { font-size: 1.14rem; margin-bottom: 16px; }
+  /* буллеты выгод: нестандартный маркер — красный глиф пламени */
+  .hero-points {
+    list-style: none;
+    display: grid; gap: 12px;
+    margin-bottom: 28px;
+  }
+  .hero-points li {
+    position: relative;
+    padding-left: 30px;
+    font-size: 1.14rem; font-weight: 500;
+    color: var(--ink);
+  }
+  .hero-points li::before {
+    content: "";
+    position: absolute; left: 0; top: 0.1em;
+    width: 20px; height: 20px;
+    background-color: var(--accent);
+    -webkit-mask: var(--flame) center / contain no-repeat;
+            mask: var(--flame) center / contain no-repeat;
+  }
+  /* ценник: белая плашка с красным бордером слева — как callout в секции «Дожиг» */
+  .hero-price {
+    display: inline-flex; align-items: center; gap: 16px;
+    background: #fffdf8;
+    border-left: 4px solid var(--accent);
+    /* слева не скругляем: красная кромка остаётся ровной */
+    border-radius: 0 var(--r-m) var(--r-m) 0;
+    padding: 0.85em 1.2em;
+    margin-bottom: 28px;
+  }
+  .hero-price strong {
+    font-family: var(--display); font-weight: 400;
+    font-size: clamp(1.6rem, 2.6vw, 2rem); line-height: 1;
+    white-space: nowrap;
+    color: var(--accent);
+  }
+  .hero-price span { font-size: 0.95rem; line-height: 1.35; max-width: 17ch; color: var(--ink-soft); }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+  /* мобилки: обе кнопки в одну строку — делят ширину, компактнее отступы и шрифт */
+  @media (max-width: 767px) {
+    .hero-cta { gap: 8px; }
+    .hero-cta .btn {
+      flex: 1; padding: 1em 0.4em;
+      font-size: 0.8rem; letter-spacing: 0.02em;
+      text-align: center;
+    }
+  }
+  /* фото в естественной вертикальной пропорции, без растяжения и обрезки */
+  .hero-photo { align-self: center; }
+  .hero-photo .shot-link { height: auto; }
+  @media (min-width: 900px) { .hero-photo { padding-block: 40px; } }
+  /* элемент по размеру самой картинки (не object-fit: contain в широком боксе) — иначе скругление уходит на невидимые поля */
+  .hero-photo img {
+    width: auto; max-width: 100%; height: auto;
+    max-height: calc(100dvh - var(--header-h) - 110px - 80px);
+    margin-inline: auto;
+  }
+  /* на мобилке фото не должно упираться в полосу фактов */
+  @media (max-width: 899px) {
+    .hero-photo { padding-bottom: 40px; }
+    .hero-photo img { max-height: 62vh; }
+  }
+
+  /* полоса фактов под героем: глубокий песок */
+  .hero-band {
+    background: var(--band);
+    color: var(--ink);
+    border-block: 1px solid var(--line);
+  }
+  .hero-band .wrap {
+    display: flex; flex-wrap: wrap; gap: 14px 40px;
+    align-items: center; justify-content: center;
+    padding-block: 16px;
+    min-height: 78px;
+  }
+  .hero-facts { display: flex; flex-wrap: wrap; gap: 8px 0; list-style: none; justify-content: center; }
+  .hero-band .tags { justify-content: center; }
+  .hero-facts li {
+    font-family: var(--display); font-weight: 400; font-size: 1rem;
+    letter-spacing: 0.02em; text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hero-facts li + li { border-left: 1px solid var(--band-line); margin-left: 20px; padding-left: 20px; }
+  /* на мобилке факты в столбик: без «висящих» разделителей на переносах */
+  @media (max-width: 767px) {
+    .hero-facts { flex-direction: column; align-items: center; gap: 6px; }
+    .hero-facts li + li { border-left: none; margin-left: 0; padding-left: 0; }
+  }
+  .hero-band .tags li { border-color: var(--band-line); color: var(--ink-soft); }
+
+  /* ============ 2. История: текст + карточка автора ============ */
+  .story-split { display: grid; grid-template-columns: 1fr; gap: 44px; }
+  @media (min-width: 900px) {
+    .story-split {
+      grid-template-columns: minmax(0, 66ch) minmax(260px, 320px);
+      gap: 80px; justify-content: center; align-items: start;
+    }
+  }
+  .story .col { max-width: 66ch; }
+  .story h2 { margin-bottom: 28px; }
+  .story .lede { font-size: 1.2rem; }
+  .story p + p { margin-top: 20px; }
+  .story figure { margin-block: 40px; }
+  /* квадрат вместо 4:3: входят открытая топка, дверца и красные задвижки */
+  .story figure img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 45%; }
+  /* карточка автора: на десктопе едет рядом с текстом */
+  .author-card { max-width: 320px; }
+  @media (min-width: 900px) { .author-card { position: sticky; top: 96px; } }
+  /* родная вертикаль 2:3, без кропа; ссылка-лайтбокс не выше самого фото */
+  .author-card .shot-link { height: auto; }
+  .author-card img { width: 100%; }
+  .author-caption { margin-top: 14px; font-size: 1rem; color: var(--ink-mute); }
+  .author-caption strong { color: var(--ink); font-weight: 600; }
+
+  /* ============ 3. Как работает: сплит-реверс, фото в левый край ============ */
+  .how { background: var(--bg-deep); }
+  .how-split { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+  @media (min-width: 900px) { .how-split { grid-template-columns: 0.88fr 1.12fr; gap: 72px; } }
+  .how-photo { align-self: center; }
+  /* вертикальное фото 3:4 показываем целиком, без обрезки, вписанным в колонку */
+  .how-photo img { display: block; width: 100%; max-width: 560px; height: auto; margin-inline: auto; }
+  @media (max-width: 899px) { .how-photo img { max-width: 400px; } }
+  /* блок длинный: на десктопном сплите фото «плавает» при прокрутке, как карточка автора */
+  @media (min-width: 900px) {
+    .how-photo { align-self: start; position: sticky; top: 96px; }
+    /* прилипшее фото целиком помещается под шапкой даже на невысоких экранах */
+    .how-photo img { width: auto; max-width: min(100%, 560px); max-height: calc(100dvh - 120px); }
+  }
+  .how h2 { margin-bottom: 24px; }
+  .how p + p, .how ol + p { margin-top: 20px; }
+  /* этапы горения: красные номера в духе карточек «Поэтапное горение» */
+  .how-steps {
+    list-style: none; counter-reset: hs;
+    display: grid; gap: 12px;
+    margin-top: 14px;
+  }
+  .how-steps li {
+    counter-increment: hs;
+    position: relative; padding-left: 34px;
+    color: var(--ink-soft); max-width: 62ch;
+  }
+  .how-steps li::before {
+    content: counter(hs);
+    position: absolute; left: 0; top: 0;
+    font-family: var(--display); font-size: 1.2rem; line-height: 1.5;
+    color: var(--accent);
+  }
+  .callout {
+    margin-top: 32px;
+    background: var(--bg);
+    border-left: 4px solid var(--accent);
+    /* слева не скругляем: красная кромка остаётся ровной */
+    border-radius: 0 var(--r-m) var(--r-m) 0;
+    padding: 28px 32px;
+  }
+  .callout h3 { font-size: 1.26rem; margin-bottom: 14px; }
+
+  /* ============ 4. Дожиг: единственный тёмный блок страницы ============ */
+  .burn { background: var(--graphite); color: var(--on-graphite); }
+  .burn-split { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+  @media (min-width: 900px) { .burn-split { grid-template-columns: 1.05fr 0.95fr; gap: 72px; } }
+  .burn h2 { margin-bottom: 22px; }
+  .burn p { color: var(--on-graphite-soft); }
+  .burn p + p { margin-top: 18px; }
+  .burn .btn { margin-top: 32px; }
+  /* квадрат + сдвиг влево: красная ручка не режется */
+  .burn-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 22% 40%; }
+  @media (max-width: 899px) { .burn-photo { order: -1; } }
+
+  /* ============ 4b. Видео «Печь в работе»: вертикальный ролик, старт по клику ============ */
+  .video { background: var(--bg-deep); }
+  .video-split { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+  /* на десктопе видео слева, текст справа; на мобилках порядок из разметки: текст → видео */
+  @media (min-width: 900px) {
+    .video-split { grid-template-columns: 0.9fr 1.1fr; gap: 72px; }
+    .video-split > div:first-child { order: 2; }
+  }
+  .video h2 { margin-bottom: 24px; }
+  .video p + p { margin-top: 20px; }
+  /* ширина от высоты экрана: вертикальный ролик 9:16 не вылезает за вьюпорт */
+  .video-frame {
+    position: relative;
+    width: 100%;
+    max-width: min(420px, calc(78dvh * 9 / 16));
+    margin-inline: auto;
+    border-radius: var(--r-l);
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; }
+  /* до старта постер живёт в том же тоне, что фото страницы; живое видео не приглушаем */
+  .video-frame:not(.started) video { filter: var(--photo-filter); }
+  .video-frame.started { cursor: auto; }
+  .video-play {
+    position: absolute; inset: 0; margin: auto;
+    width: 88px; height: 88px;
+    padding: 0; border: none; cursor: pointer;
+    background: var(--accent);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    transition: background-color 0.2s ease;
+  }
+  .video-frame:hover .video-play { background: var(--accent-down); }
+  .video-frame.started .video-play { display: none; }
+  .video-play::after {
+    content: "";
+    border-style: solid;
+    border-width: 14px 0 14px 22px;
+    border-color: transparent transparent transparent var(--on-accent);
+  }
+
+  /* ============ 5. Патент: угольная карточка, как секции «Дожиг» и «Оффер» ============ */
+  /* соседи («Видео» и «Как топить») на том же фоне: их паддингов достаточно, свой убран */
+  .patent { background: var(--bg-deep); padding-block: 0; }
+  .patent .col {
+    max-width: 760px; margin-inline: auto;
+    background: var(--graphite); color: var(--on-graphite);
+    border-radius: var(--r-m);
+    padding: 36px 32px; text-align: center;
+  }
+  @media (max-width: 599px) { .patent .col { padding: 28px 22px; } }
+  .patent h2 { margin-bottom: 20px; }
+  .patent p { margin-inline: auto; color: var(--on-graphite-soft); }
+  .patent .author { margin-top: 28px; font-size: 1rem; color: var(--on-graphite-soft); }
+  /* «корочка» патента: миниатюра по центру между текстом и подписью, клик — полный размер */
+  .patent .patent-doc {
+    display: block; width: min(280px, 72%);
+    margin: 30px auto 0; cursor: zoom-in;
+  }
+  .patent .patent-doc img { border-radius: var(--r-s); }
+
+  /* ============ 6. Как топить: сплит — шаги 2×2 + вертикальное фото поддувал ============ */
+  .steps { background: var(--bg-deep); }
+  .steps-split { display: grid; grid-template-columns: 1fr; gap: 36px; }
+  @media (min-width: 900px) {
+    .steps-split { grid-template-columns: 1.15fr 0.85fr; gap: 72px; align-items: center; }
+  }
+  .steps-photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+  @media (max-width: 899px) {
+    .steps-photo { order: -1; }
+    .steps-photo img { aspect-ratio: auto; height: 460px; object-position: center 55%; }
+  }
+  .steps h2 { margin-bottom: 12px; }
+  .steps-sub { margin-bottom: 44px; }
+  .steps ol {
+    list-style: none; counter-reset: step;
+    display: grid; grid-template-columns: 1fr; gap: 28px;
+  }
+  @media (min-width: 640px) {
+    .steps ol { grid-template-columns: 1fr 1fr; gap: 36px 40px; }
+    /* нечётное число карточек: последняя растягивается на обе колонки */
+    .steps ol li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .steps ol li {
+    counter-increment: step;
+    border: 2px solid var(--ink);
+    border-radius: var(--r-m);
+    padding: 20px 22px;
+    color: var(--ink-soft);
+  }
+  .steps ol li::before {
+    content: counter(step);
+    display: block;
+    font-family: var(--display);
+    font-size: 3rem; font-weight: 400; line-height: 1;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .steps .note { margin-top: 40px; font-size: 1rem; color: var(--ink-mute); }
+
+  /* ============ 7. Характеристики: техсетка, как чертёжная таблица ============ */
+  .specs h2 { margin-bottom: 40px; }
+  .specs-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+    background: var(--line); border: 1px solid var(--line);
+    /* скругляется контейнер целиком, ячейки и фото обрезаются по нему */
+    border-radius: var(--r-l);
+    overflow: hidden;
+  }
+  @media (min-width: 900px) {
+    .specs-grid {
+      grid-template-columns: repeat(4, 1fr);
+      /* фикс высоты двух верхних рядов: вертикальное фото не распирает таблицу */
+      grid-template-rows: 280px 280px auto;
+      grid-template-areas:
+        "photo photo m1 m2"
+        "photo photo m3 m4"
+        "l1 l2 l3 l4";
+    }
+    .specs-photo { grid-area: photo; }
+    .cell-m1 { grid-area: m1; } .cell-m2 { grid-area: m2; }
+    .cell-m3 { grid-area: m3; } .cell-m4 { grid-area: m4; }
+    .cell-l1 { grid-area: l1; } .cell-l2 { grid-area: l2; }
+    .cell-l3 { grid-area: l3; } .cell-l4 { grid-area: l4; }
+  }
+  .specs-photo { background: var(--band); }
+  /* фото — ячейка техсетки: углы режет сам контейнер, свой радиус не нужен */
+  .specs-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; border-radius: 0; }
+  @media (max-width: 899px) { .specs-photo { grid-column: 1 / -1; } .specs-photo img { max-height: 420px; } }
+  /* очень узкие экраны (≈320–479 px): техсетка в один столбец — две колонки здесь слишком тесны */
+  @media (max-width: 479px) { .specs-grid { grid-template-columns: 1fr; } }
+  .spec-cell {
+    background: var(--bg);
+    padding: 24px 26px;
+    display: flex; flex-direction: column; justify-content: center; gap: 6px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+  .spec-cell dt { font-size: 0.93rem; color: var(--ink-mute); transition: color 0.25s ease; }
+  .spec-cell dd {
+    font-family: var(--display);
+    font-size: clamp(1.3rem, 2vw, 1.7rem); font-weight: 400;
+    line-height: 1.2;
+    transition: color 0.25s ease;
+  }
+  .spec-cell.small dd { font-family: var(--body); font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
+  /* ячейка «сталь 4 мм» — акцентно-красная, как ручки печи */
+  .spec-cell.metal { background: var(--accent); }
+  .spec-cell.metal dt { color: var(--on-accent); }
+  .spec-cell.metal dd { color: var(--on-accent); }
+  /* hover: обычная ячейка уходит в графит со светлым текстом */
+  @media (hover: hover) {
+    .spec-cell:hover { background: var(--graphite); }
+    .spec-cell:hover dt { color: var(--on-graphite-soft); }
+    .spec-cell:hover dd { color: var(--on-graphite); }
+    /* красная ячейка при hover — затенённый акцент */
+    .spec-cell.metal:hover { background: var(--accent-down); }
+    .spec-cell.metal:hover dt { color: var(--on-accent); }
+    .spec-cell.metal:hover dd { color: var(--on-accent); }
+  }
+  .specs .note { margin-top: 24px; font-size: 1rem; color: var(--ink-mute); }
+
+  /* ============ 8. Оффер: графитовый блок, цена крупно, фото в правый край ============ */
+  .offer { background: var(--graphite); color: var(--on-graphite); }
+  .offer p { color: var(--on-graphite-soft); }
+  /* буллеты-пламя на тёмном фоне: перебиваем светлым цвет из .hero-points li (там --ink) */
+  .offer .hero-points li { color: var(--on-graphite); }
+  .offer-split { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+  @media (min-width: 900px) { .offer-split { grid-template-columns: 1.08fr 0.92fr; gap: 72px; } }
+  .offer-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 26px; }
+  .offer-copy h2 { font-size: clamp(1.95rem, 3.6vw, 2.75rem); }
+  /* фото мастерской в естественной пропорции, без растяжения на весь блок */
+  .offer-photo { align-self: center; }
+  .offer-photo .shot-link { height: auto; }
+  /* элемент по размеру картинки, без прозрачных полей — скругление ложится на само фото */
+  .offer-photo img { width: auto; max-width: 100%; height: auto; max-height: 640px; margin-inline: auto; }
+  /* мобилка: фото идёт после текста и кнопки (без order), на всю ширину кадром 3:4 — как соседние фото */
+  @media (max-width: 899px) {
+    .offer-photo img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; max-height: none; margin-inline: 0; }
+  }
+  /* цена в заголовке оффера: красный акцент (тон светлее --accent для контраста на графите) */
+  .offer-price { color: #e2483c; white-space: nowrap; }
+
+  /* ============ Модалка заявки ============ */
+  .lead-modal {
+    /* fixed + inset + margin auto: всегда по центру вьюпорта, где бы ни была прокрутка */
+    position: fixed; inset: 0; margin: auto;
+    width: min(460px, calc(100vw - 32px));
+    height: fit-content;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    border: none;
+    border-radius: var(--r-l);
+    background: var(--bg);
+    color: var(--ink);
+    padding: 30px 28px 28px;
+  }
+  .lead-modal::backdrop { background: rgba(29, 26, 21, 0.6); }
+  .lead-modal h3 { font-size: 1.26rem; margin-bottom: 8px; padding-right: 36px; }
+  .lead-sub { font-size: 0.98rem; color: var(--ink-mute); margin-bottom: 16px; }
+  /* плашка портфолио-копии: в боевой версии её нет, форма там реально отправляет заявку */
+  .lead-demo {
+    margin-bottom: 22px;
+    padding: 10px 12px;
+    border-left: 3px solid var(--accent);
+    border-radius: var(--r-s);
+    background: var(--bg-deep);
+    font-size: 0.85rem; line-height: 1.45; color: var(--ink-mute);
+  }
+  .lead-demo strong { color: var(--ink-soft); }
+  .lead-close {
+    position: absolute; top: 8px; right: 8px;
+    width: 40px; height: 40px;
+    background: none; border: none; cursor: pointer;
+    font-size: 26px; line-height: 1; color: var(--ink-mute);
+  }
+  .lead-close:hover { color: var(--accent); }
+  .lead-form { display: flex; flex-direction: column; gap: 14px; }
+  .lead-form label > span {
+    display: block; margin-bottom: 5px;
+    font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--ink-soft);
+  }
+  .lead-form input[type="text"],
+  .lead-form input[type="tel"],
+  .lead-form textarea {
+    width: 100%;
+    padding: 0.7em 0.85em;
+    font: inherit; color: var(--ink);
+    background: #fdfaf2;
+    border: 1px solid var(--band-line);
+    border-radius: var(--r-s);
+  }
+  .lead-form textarea { resize: vertical; }
+  /* фокус — нейтральный (тёмная рамка), красным подсвечивается только невалидное поле */
+  .lead-form input:focus-visible,
+  .lead-form textarea:focus-visible { outline: none; border-color: var(--ink-soft); }
+  .lead-form input:user-invalid,
+  .lead-form textarea:user-invalid { border-color: var(--accent); outline: 1px solid var(--accent); outline-offset: 0; }
+  .lead-consent {
+    display: flex; gap: 10px; align-items: flex-start;
+    font-size: 0.9rem; line-height: 1.45; color: var(--ink-mute);
+  }
+  .lead-consent input {
+    flex-shrink: 0; margin-top: 3px;
+    width: 16px; height: 16px;
+    accent-color: var(--accent);
+  }
+  /* согласие — не капсом и мельче обычных подписей полей */
+  .lead-form .lead-consent > span {
+    display: block; margin-bottom: 0;
+    text-transform: none; letter-spacing: normal;
+    font-size: 0.85rem; color: var(--ink-mute);
+  }
+  .lead-consent a { color: var(--accent); text-underline-offset: 2px; }
+  .lead-consent a:hover { color: var(--ink); }
+  .lead-form .btn { margin-top: 6px; }
+  .lead-success { font-size: 1.05rem; color: var(--ink); }
+
+  /* ============ Контакты ============ */
+  .kontakty h2 { margin-bottom: 32px; }
+  .contacts-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 560px) { .contacts-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 900px) { .contacts-grid { grid-template-columns: repeat(4, 1fr); } }
+  .contact-card {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+    padding: 22px 24px;
+    background: var(--bg-deep); border-radius: var(--r-m);
+    text-decoration: none; color: var(--ink);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .contact-card svg { color: var(--accent); flex-shrink: 0; transition: color 0.2s ease; }
+  /* фирменный глиф MAX на красной подложке (сам логотип — светлый) */
+  .max-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px;
+    background: var(--accent); border-radius: var(--r-s);
+    flex-shrink: 0;
+  }
+  .contact-card .max-badge svg { color: var(--bg); }
+  .contact-label {
+    font-size: 0.86rem; text-transform: uppercase; letter-spacing: 0.05em;
+    color: var(--ink-mute);
+  }
+  .contact-value { font-weight: 600; font-size: 1.1rem; line-height: 1.4; }
+  a.contact-card:hover { background: var(--band); color: var(--accent); }
+  /* адрес и график — не ссылки, без hover; на десктопе делят второй ряд пополам */
+  .contact-card--static { cursor: default; }
+  .contact-card--static .contact-value { font-weight: 500; color: var(--ink-soft); }
+  @media (min-width: 900px) { .contact-card--static { grid-column: span 2; } }
+
+  /* Подвал полностью общий — все правила в assets/css/base.css */
+
+  /* ============ Motion: точечный reveal ниже первого экрана (первый экран без анимаций — LCP) ============ */
+  @media (prefers-reduced-motion: no-preference) {
+    html.js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity var(--dur-reveal) var(--ease-out), transform var(--dur-reveal) var(--ease-out);
+    }
+    html.js .reveal.in { opacity: 1; transform: none; }
+
+    /* Каскад: контейнер получает .reveal-group, прямые дети выезжают по очереди.
+       Задержки статичны через :nth-child — не CSS-переменная на родителе (не пересчитывает детей). */
+    html.js .reveal-group > * {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity var(--dur-reveal) var(--ease-out), transform var(--dur-reveal) var(--ease-out);
+    }
+    html.js .reveal-group.in > * { opacity: 1; transform: none; }
+    html.js .reveal-group.in > *:nth-child(1) { transition-delay: 0ms; }
+    html.js .reveal-group.in > *:nth-child(2) { transition-delay: 60ms; }
+    html.js .reveal-group.in > *:nth-child(3) { transition-delay: 120ms; }
+    html.js .reveal-group.in > *:nth-child(4) { transition-delay: 180ms; }
+    html.js .reveal-group.in > *:nth-child(5) { transition-delay: 240ms; }
+    html.js .reveal-group.in > *:nth-child(6) { transition-delay: 300ms; }
+    html.js .reveal-group.in > *:nth-child(n+7) { transition-delay: 360ms; } /* хвост капим, чтобы каскад не тянулся */
+  }
+
+  /* === scroll-reveal ВРЕМЕННО ОТКЛЮЧЁН. Вернуть анимацию — удалить класс "no-anim" у <html> (стр. 2). === */
+  html.no-anim .reveal,
+  html.no-anim .reveal-group > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Печь Поликарпова",
+  "description": "Стальная печь длительного горения с разделённой топкой: закладка горит в два этапа, на 40–50 % дольше, без перекрытия воздуха. Сталь 4 мм, мощность 5 кВт, вес 40 кг, огнеупорное стекло в комплекте.",
+  "image": [
+    "https://roman-purtow.ru/pech-polikarpova-public/assets/img/01.jpg",
+    "https://roman-purtow.ru/pech-polikarpova-public/assets/img/06.jpg",
+    "https://roman-purtow.ru/pech-polikarpova-public/assets/img/09.jpg"
+  ],
+  "brand": { "@type": "Brand", "name": "Печь Поликарпова" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://roman-purtow.ru/pech-polikarpova-public/",
+    "price": 21000,
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/PreOrder",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "ООО «Три Кита»",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Енисейская, д. 32б",
+        "addressLocality": "Томск",
+        "postalCode": "634041",
+        "addressCountry": "RU"
+      }
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Печь Поликарпова в работе",
+  "description": "Таймлапс протопки: закладка прогорает в два этапа — сначала первая половина, потом огонь переходит на вторую.",
+  "thumbnailUrl": "https://roman-purtow.ru/pech-polikarpova-public/assets/img/video-poster.jpg",
+  "contentUrl": "https://roman-purtow.ru/pech-polikarpova-public/assets/video/gorenie.mp4",
+  "uploadDate": "2026-07-10",
+  "duration": "PT1M5S"
+}
+</script>
+</head>
+<body id="top">
+
+<!-- Спрайт повторяющихся иконок: ВК и телефон встречаются в шапке и в контактах -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="icon-vk" viewBox="0 0 24 24">
+    <mask id="vk-badge" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <path d="M7.0084 8.0587c.0768 3.6893 1.921 5.9047 5.1552 5.9047h.1834v-2.1113c1.1874.1181 2.0865.9873 2.4479 2.1113h1.6799c-.4617-1.6799-1.674-2.6081-2.4315-2.9628.7575-.4382 1.8222-1.5028 2.0761-2.8462H14.517c-.3322 1.0913-1.3149 2.1559-2.17 2.256V7.2635H10.634v3.9366c-.8653-.2154-1.9545-1.3613-2.0033-3.9414z" transform="translate(12 12) scale(1.4) translate(-11.7416 -10.611)" fill="#000"/>
+    </mask>
+    <path d="M0 4.7413v14.5174C0 21.7827 2.2172 24 4.7413 24h14.5174C21.7827 24 24 21.7827 24 19.2587V4.7413C24 2.2172 21.7827 0 19.2587 0H4.7413C2.2172 0 0 2.2172 0 4.7413z" mask="url(#vk-badge)"/>
+  </symbol>
+  <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.7 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.74.34 1.53.57 2.34.7A2 2 0 0 1 22 16.92z"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#top">Печь Поликарпова</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="#ideya">Как работает</a>
+      <a href="#video">Видео</a>
+      <a href="#kak-topit">Как топить</a>
+      <a href="#harakteristiki">Характеристики</a>
+      <a href="#cena">Цена</a>
+      <a href="#kontakty">Контакты</a>
+      <span class="nav-contacts">
+        <a class="nav-vk" href="https://vk.com/p_pech" target="_blank" rel="noopener" aria-label="Наша группа ВКонтакте">
+          <svg width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#icon-vk"/></svg>
+          <span class="nav-vk-label">ВКонтакте</span>
+        </a>
+        <a class="nav-phone" href="tel:+79138164715">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-phone"/></svg>
+          <span>+7&nbsp;913&nbsp;816-47-15</span>
+        </a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Герой -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>Стальная печь, которая горит на&nbsp;час-полтора дольше обычной</h1>
+          <p class="hero-sub">Ключевое решение&nbsp;— <strong>разделение топочной камеры вертикальной перегородкой на&nbsp;две половины</strong>. Дрова укладывают П-образно: часть в&nbsp;одной половине, часть в&nbsp;другой. Сгорают не&nbsp;сразу, а&nbsp;поэтапно.</p>
+          <ul class="hero-points">
+            <li>3–4&nbsp;часа активного горения, 5–6&nbsp;часов на&nbsp;тлении&nbsp;— с&nbsp;одной закладки</li>
+            <li>Огонь живой, воздух не&nbsp;перекрыт</li>
+            <li>Стекло чистое, в&nbsp;трубе нет сажи</li>
+          </ul>
+          <p class="hero-price"><strong>21&nbsp;000&nbsp;₽</strong><span>огнеупорное стекло уже в&nbsp;комплекте</span></p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" type="button" data-lead>Оставить заявку<span class="btn-note">Есть несколько печей в&nbsp;наличии</span></button>
+            <a class="btn btn-ghost" href="#ideya">Как это работает</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <a class="glightbox shot-link" href="assets/img/hero.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/hero.jpg" alt="Печь Поликарпова с распахнутой дверцей: в топке горят дрова, между ними — перегородка-эжектор с рядом отверстий, слева красная ручка, рядом сложены поленья" width="960" height="1200" fetchpriority="high">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- стальная полоса фактов -->
+  <div class="hero-band">
+    <div class="wrap">
+      <ul class="hero-facts">
+        <li>сталь 4&nbsp;мм</li>
+        <li>конструкция запатентована</li>
+        <li>своё производство в&nbsp;Томске</li>
+      </ul>
+      <ul class="tags">
+        <li>Гараж</li>
+        <li>Мастерская</li>
+        <li>Бытовка</li>
+        <li>Дачный дом</li>
+        <li>Теплица</li>
+        <li>Лесная заимка</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2. История -->
+  <section class="story" id="ideya">
+    <div class="wrap">
+      <div class="story-split">
+        <div class="col">
+          <h2 class="reveal">Идея, которая лежит в&nbsp;основе печки</h2>
+          <p class="lede">На&nbsp;популярном строительном форуме есть «жаркие» темы про длительность горения печей. Ведущие специалисты печного дела спорили, какие печи лучше: колосниковые или подовые, какое горение эффективнее: нижнее или верхнее. Везде есть свои плюсы и&nbsp;минусы.</p>
+          <figure class="reveal">
+            <a class="glightbox shot-link" href="assets/img/06.jpg" data-gallery="pech">
+              <img class="photo" src="assets/img/06.jpg" alt="Открытая топка печи: вертикальная перегородка с отверстиями делит камеру на две половины, дверца со стеклом распахнута" width="960" height="1280" loading="lazy">
+            </a>
+          </figure>
+          <p>Я зашёл с&nbsp;другой стороны, через ТРИЗ: <em>а&nbsp;можно&nbsp;ли собрать в&nbsp;одной печи всё сразу&nbsp;— нижний розжиг, верхнее горение, поэтапное сгорание&nbsp;— и&nbsp;чтобы горело долго, не&nbsp;перекрывая воздух?</em></p>
+          <p>Вывод вышел упрямый: физику не&nbsp;обманешь. Горение&nbsp;— простая окислительная реакция, ей нужен кислород. Стоит зажать воздух, и&nbsp;пойдут недожог и&nbsp;сажа. Заслонкой процесс не&nbsp;перехитрить, оставалось играть формой самой топки.</p>
+        </div>
+        <aside class="author-card reveal">
+          <a class="glightbox shot-link" href="assets/img/alex-polikarpov.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/alex-polikarpov.jpg" alt="Александр Поликарпов, автор конструкции печи: портрет со скрещёнными руками, в зелёной рубашке" width="1400" height="2100" loading="lazy">
+          </a>
+          <p class="author-caption"><strong>Александр Поликарпов</strong>&nbsp;— автор конструкции</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Как работает -->
+  <section class="how" id="kak-rabotaet">
+    <div class="wrap">
+      <div class="how-split">
+        <div class="how-photo reveal">
+          <a class="glightbox shot-link" href="assets/img/07.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/07.jpg" alt="Перегородка-эжектор крупным планом: полая стальная пластина с рядом круглых отверстий внутри топки" width="960" height="1280" loading="lazy">
+          </a>
+        </div>
+        <div>
+          <h2 class="reveal">Всё решила одна перегородка</h2>
+          <p>Топка разделена вертикальной перегородкой на&nbsp;две половины. Перегородка перекрывает пространство, но&nbsp;не&nbsp;до&nbsp;самого верха. Дрова ложатся П-образно: слева, поверху и&nbsp;справа.</p>
+          <p>Работает так:</p>
+          <ol class="how-steps">
+            <li>Розжиг&nbsp;— снизу, в&nbsp;левом углу.</li>
+            <li>Пламя разгорается и&nbsp;поднимается по&nbsp;первой половине (вторая половина не&nbsp;горит).</li>
+            <li>Примерно через час загораются верхние поленья второй половины.</li>
+            <li>Горит вторая половина&nbsp;— от&nbsp;верхних дров к&nbsp;низу (здесь&nbsp;— режим «верхнего горения»).</li>
+            <li>Первая половина сгорает полностью, вторая догорает.</li>
+          </ol>
+          <p>На&nbsp;этом этапе можно делать вторую закладку&nbsp;— и&nbsp;все этапы повторяются вновь, только в&nbsp;другую сторону.</p>
+          <p>Поэтапное горение происходит без участия «оператора» печи.</p>
+          <div class="callout reveal">
+            <h3>Верхнее горение возвращается с&nbsp;каждой закладкой</h3>
+            <p>У&nbsp;обычной печи верхнее горение случается один раз, на&nbsp;первой растопке: дальше свежие дрова схватываются снизу, от&nbsp;углей. Здесь после прогорания первой половины во&nbsp;второй ещё лежат дрова. Свежая закладка разгорается от&nbsp;них, и&nbsp;верхнее горение включается снова&nbsp;— пусть на&nbsp;пол-печи, зато при каждой протопке.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Дожиг и чистота: единственный тёмный блок -->
+  <section class="burn">
+    <div class="wrap">
+      <div class="burn-split">
+        <div>
+          <h2 class="reveal">Дым из&nbsp;трубы&nbsp;— чистый, без сажи и&nbsp;копоти</h2>
+          <p>Перегородка не&nbsp;простая. Это, по&nbsp;сути, <strong>эжектор</strong>. Он&nbsp;подаёт подогретый воздух в&nbsp;верхнюю зону топки и&nbsp;в&nbsp;обе камеры. Дымовые газы, которые в&nbsp;обычной печи улетели&nbsp;бы в&nbsp;трубу, догорают прямо в&nbsp;камере. Для максимального КПД установлен отсекатель пламени. В&nbsp;итоге из&nbsp;трубы идёт белый, еле заметный дымок.</p>
+          <p>Часть воздуха эжектор направляет на&nbsp;стекло. Копоть на&nbsp;нём не&nbsp;оседает: легко контролировать интенсивность огня.</p>
+          <button class="btn btn-primary" type="button" data-lead>Оставить заявку<span class="btn-note">Есть несколько печей в&nbsp;наличии</span></button>
+        </div>
+        <div class="burn-photo reveal">
+          <a class="glightbox shot-link" href="assets/img/01.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/01.jpg" alt="Печь Поликарпова целиком в три четверти: стальной корпус графитового цвета на фигурных ножках, дверца со смотровым стеклом и красной ручкой, сверху патрубок дымохода" width="960" height="1280" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4b. Видео: печь в работе -->
+  <section class="video" id="video">
+    <div class="wrap">
+      <div class="video-split">
+        <div>
+          <h2 class="reveal">Печь в&nbsp;работе</h2>
+          <p>Вся протопка, сжатая в&nbsp;минуту: за&nbsp;стеклом видно, как закладка прогорает в&nbsp;два этапа&nbsp;— сначала первая половина, потом огонь переходит на&nbsp;вторую.</p>
+        </div>
+        <div class="video-frame reveal">
+          <video preload="none" playsinline muted poster="assets/img/video-poster.jpg" width="720" height="1280" aria-label="Видео: печь Поликарпова горит, за стеклом — пламя на первой половине закладки">
+            <source src="assets/video/gorenie.mp4" type="video/mp4">
+          </video>
+          <button class="video-play" type="button" aria-label="Смотреть видео"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Патент -->
+  <section class="patent">
+    <div class="wrap">
+      <div class="col reveal">
+        <h2>На&nbsp;конструкцию получен патент</h2>
+        <p>Патент на&nbsp;полезную модель №&nbsp;244547 зарегистрирован Роспатентом 1&nbsp;июля 2026&nbsp;года. За&nbsp;формальностью простая вещь: разделённую топку признали новым решением&nbsp;— такого раньше никто не&nbsp;оформлял.</p>
+        <a class="glightbox patent-doc" href="assets/img/patent.jpg" data-gallery="pech">
+          <img src="assets/img/patent.jpg" alt="Патент на полезную модель № 244547 «Отопительная печь длительного горения», патентообладатель и автор — Александр Поликарпов" width="1130" height="1600" loading="lazy">
+        </a>
+        <p class="author">Автор конструкции&nbsp;— Александр Поликарпов</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Как топить -->
+  <section class="steps" id="kak-topit">
+    <div class="wrap">
+      <div class="steps-split">
+        <div>
+          <h2 class="reveal">Поэтапное горение</h2>
+          <p class="steps-sub">Ничего хитрого, всё управление&nbsp;— два поддувала.</p>
+          <ol class="reveal-group">
+            <li><span>Розжиг&nbsp;— снизу, в&nbsp;левом углу. Большое поддувало открыто.</span></li>
+            <li><span>Пламя разгорается и&nbsp;поднимается по&nbsp;первой половине. Большое поддувало прикрываем до&nbsp;2–3&nbsp;мм, открываем малое.</span></li>
+            <li><span>Примерно через час загораются верхние поленья второй половины.</span></li>
+            <li><span>Горит вторая половина&nbsp;— от&nbsp;верхних дров к&nbsp;низу.</span></li>
+            <li><span>Первая половина сгорает полностью, вторая догорает. Можно делать вторую загрузку.</span></li>
+          </ol>
+          <p class="note">На&nbsp;всю протопку обычно уходит 4–5&nbsp;часов (зависит от&nbsp;тяги и&nbsp;влажности дров).</p>
+        </div>
+        <div class="steps-photo">
+          <a class="glightbox shot-link" href="assets/img/13.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/13.jpg" alt="Нижняя часть печи крупным планом: два поддувала с красными задвижками и выдвинутый зольный ящик" width="960" height="1280" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Характеристики -->
+  <section class="specs" id="harakteristiki">
+    <div class="wrap">
+      <h2 class="reveal">Характеристики</h2>
+      <dl class="specs-grid reveal-group">
+        <div class="specs-photo">
+          <a class="glightbox shot-link" href="assets/img/09.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/09.jpg" alt="Печь сбоку: сварной стальной корпус графитового цвета на фигурных ножках, сверху патрубок дымохода" width="960" height="1280" loading="lazy">
+          </a>
+        </div>
+        <div class="spec-cell metal cell-m1">
+          <dt>Материал</dt>
+          <dd>сталь 4&nbsp;мм</dd>
+        </div>
+        <div class="spec-cell cell-m2">
+          <dt>Мощность</dt>
+          <dd>5&nbsp;кВт</dd>
+        </div>
+        <div class="spec-cell cell-m3">
+          <dt>Вес</dt>
+          <dd>40&nbsp;кг</dd>
+        </div>
+        <div class="spec-cell cell-m4">
+          <dt>Патрубок трубы</dt>
+          <dd>Ø&nbsp;115&nbsp;мм</dd>
+        </div>
+        <div class="spec-cell small cell-l1">
+          <dt>Топка (В×Ш×Г)</dt>
+          <dd>380&nbsp;×&nbsp;250&nbsp;×&nbsp;450&nbsp;мм</dd>
+        </div>
+        <div class="spec-cell small cell-l2">
+          <dt>Загрузка</dt>
+          <dd>8&nbsp;средних поленьев</dd>
+        </div>
+        <div class="spec-cell small cell-l3">
+          <dt>Комплектация</dt>
+          <dd>зольник, отсекатель пламени, огнеупорное стекло</dd>
+        </div>
+        <div class="spec-cell small cell-l4">
+          <dt>Отапливаемое помещение</dt>
+          <dd>около 50&nbsp;м³</dd>
+        </div>
+      </dl>
+      <p class="note">Дверца со&nbsp;смотровым стеклом уплотнена по&nbsp;контуру, зольный ящик&nbsp;— выдвижной.</p>
+    </div>
+  </section>
+
+  <!-- 8. Оффер -->
+  <section class="offer" id="cena">
+    <div class="wrap">
+      <div class="offer-split">
+        <div class="offer-copy">
+          <h2 class="reveal">Печь Поликарпова&nbsp;— <span class="offer-price">21&nbsp;000&nbsp;₽</span></h2>
+          <p class="reveal">Заинтересовала печь&nbsp;— звоните или пишите: расскажем подробнее, обсудим изготовление и&nbsp;доставку. Оплату проведём официально, печь надёжно упакуем и&nbsp;отправим в&nbsp;любой регион России.</p>
+          <ul class="hero-points">
+            <li>Огнеупорное стекло (ROBAX) уже в&nbsp;комплекте&nbsp;— докупать отдельно ничего не&nbsp;нужно (кроме трубы под ваш размер)</li>
+            <li>Печи варим сами, на&nbsp;своём производстве в&nbsp;Томске, и&nbsp;отправляем по&nbsp;всей России</li>
+            <li>Несколько печей есть в&nbsp;наличии&nbsp;— остальные варим под&nbsp;заказ</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-lead>Оставить заявку<span class="btn-note">Есть несколько печей в&nbsp;наличии</span></button>
+        </div>
+        <div class="offer-photo reveal">
+          <a class="glightbox shot-link" href="assets/img/16.jpg" data-gallery="pech">
+            <img class="photo" src="assets/img/16.jpg" alt="Мастерская в Томске: гидравлический пресс и несколько стальных корпусов печей в процессе сборки" width="720" height="1280" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Контакты -->
+  <section class="kontakty" id="kontakty">
+    <div class="wrap">
+      <h2 class="reveal">Как с&nbsp;нами связаться</h2>
+      <div class="contacts-grid reveal-group">
+
+        <a class="contact-card" href="tel:+79138164715">
+          <svg width="26" height="26" aria-hidden="true"><use href="#icon-phone"/></svg>
+          <span class="contact-label">Мой телефон</span>
+          <span class="contact-value">+7&nbsp;913&nbsp;816-47-15</span>
+        </a>
+
+        <a class="contact-card" href="mailto:retroznak@mail.ru">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          <span class="contact-label">Почта</span>
+          <span class="contact-value">retroznak@mail.ru</span>
+        </a>
+
+        <a class="contact-card" href="https://vk.com/p_pech" target="_blank" rel="noopener">
+          <svg width="32" height="32" fill="currentColor" aria-hidden="true"><use href="#icon-vk"/></svg>
+          <span class="contact-label">ВКонтакте</span>
+          <span class="contact-value">vk.com/p_pech</span>
+        </a>
+
+        <a class="contact-card" href="https://max.ru/u/f9LHodD0cOLCLZyu9tIkY_VPRIdUep8sS-hkrmdCeeS39DfMCvuYOfS9Lmk" target="_blank" rel="noopener">
+          <span class="max-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.2584 23.932C9.90326 23.932 8.80813 23.5863 6.90572 22.2052C5.70199 23.7598 1.89063 24.9741 1.72447 22.8964C1.72447 21.3365 1.38036 20.0184 0.991765 18.5794C0.527284 16.8066 0 14.8328 0 11.9719C0 5.13964 5.58162 0 12.1943 0C18.8148 0 23.9999 5.39327 23.9999 12.0363C24.0222 18.5755 18.769 23.8978 12.2584 23.932ZM12.3552 5.90578C9.13392 5.73889 6.62441 7.97819 6.06835 11.4896C5.61041 14.3965 6.42423 17.9368 7.11768 18.1208C7.45001 18.201 8.28739 17.5215 8.80813 16.9985C9.67041 17.5969 10.6746 17.9564 11.7193 18.0406C15.0557 18.2023 17.908 15.6502 18.1318 12.3017C18.2626 8.94672 15.6929 6.10422 12.3552 5.91235V5.90578Z"/></svg></span>
+          <span class="contact-label">Мессенджер MAX</span>
+          <span class="contact-value">Написать в&nbsp;MAX</span>
+        </a>
+
+        <div class="contact-card contact-card--static">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="contact-label">Адрес</span>
+          <span class="contact-value">ООО «Три Кита», г.&nbsp;Томск, ул.&nbsp;Енисейская,&nbsp;32б.</span>
+        </div>
+
+        <div class="contact-card contact-card--static">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span class="contact-label">График работы</span>
+          <span class="contact-value">Пн–Пт&nbsp;9:00–18:00, СБ, ВС&nbsp;— выходной</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <p class="footer-legal">©&nbsp;<span id="year">2026</span> Печь Поликарпова · ООО «Три Кита» · ОГРН&nbsp;1097017011079 · <a class="policy-link" href="privacy/">Политика конфиденциальности</a></p>
+      <div class="footer-end">
+      <p class="footer-credit">Сайт разработал <a class="credit-link" href="https://roman-purtow.ru" target="_blank" rel="noopener noreferrer nofollow"><svg class="credit-logo" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="120" height="120" rx="35" fill="#F6522E"></rect><path d="M35.0724 93.5249C34.914 89.9351 34.8348 85.9759 34.8348 81.6471C34.8348 77.4766 34.914 73.0422 35.0724 68.3439C35.2308 63.6456 35.4683 58.8944 35.7851 54.0905C36.1018 49.2338 36.5241 44.509 37.052 39.9163C36.2074 40.1275 35.3891 40.3386 34.5973 40.5498C33.8582 40.7081 33.1719 40.8929 32.5385 41.1041L28.5 28.5136C41.2753 25.5045 51.9125 24 60.4118 24C77.6742 24 86.3054 30.5724 86.3054 43.7172C86.3054 49.8937 84.2466 54.8032 80.129 58.4457C76.0113 62.0354 69.9668 64.3054 61.9955 65.2557C66.7994 69.3205 71.6297 72.6727 76.4864 75.3122C81.3959 77.8989 86.3582 80.0897 91.3733 81.8846L82.6629 93.5249C79.865 92.5219 76.9351 91.1229 73.8733 89.3281C70.8115 87.5332 67.776 85.5535 64.767 83.3891C61.7579 81.2247 58.8808 79.0339 56.1357 76.8167C53.4434 74.5996 51.0415 72.5407 48.9299 70.6403C48.8771 74.2828 48.8243 77.9781 48.7715 81.7262C48.7715 85.4216 48.7715 89.2489 48.7715 93.2081L48.2964 93.6833C46.2903 93.6833 44.1259 93.6833 41.8032 93.6833C39.5332 93.736 37.4744 93.8416 35.6267 94L35.0724 93.5249ZM59.6991 36.5905C58.221 36.5905 56.69 36.6697 55.1063 36.8281C53.5226 36.9336 51.9389 37.092 50.3552 37.3032C50.144 40.2594 49.9593 43.1893 49.8009 46.0928C49.6425 48.9434 49.5106 51.7941 49.405 54.6448C51.7278 54.592 54.2353 54.46 56.9276 54.2489C59.6727 53.9849 62.2594 53.5098 64.6878 52.8235C67.1161 52.0845 69.0958 51.0287 70.6267 49.6561C72.2104 48.2836 73.0023 46.4623 73.0023 44.1923C73.0023 41.5528 71.9201 39.6259 69.7557 38.4118C67.5913 37.1976 64.2391 36.5905 59.6991 36.5905Z" fill="white"></path></svg>Роман&nbsp;Пуртов</a></p>
+        <a class="up" href="#top">Наверх&nbsp;↑</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Единая форма заявки: открывается с любой кнопки [data-lead] -->
+<dialog class="lead-modal" id="lead-modal" aria-labelledby="lead-title">
+  <button class="lead-close" type="button" data-lead-close aria-label="Закрыть">&times;</button>
+  <h3 id="lead-title">Заявка на&nbsp;печь</h3>
+  <p class="lead-sub">Оставьте телефон&nbsp;— перезвоним, ответим на&nbsp;вопросы и&nbsp;оформим предзаказ.</p>
+  <p class="lead-demo"><strong>Демонстрационная версия.</strong> Это портфолио-копия сайта: форма ничего не&nbsp;отправляет и&nbsp;не&nbsp;собирает данные&nbsp;— введённое остаётся в&nbsp;браузере.</p>
+  <form class="lead-form">
+    <label>
+      <span>Имя</span>
+      <input type="text" name="name" autocomplete="name" placeholder="Как к&nbsp;вам обращаться" autofocus>
+    </label>
+    <label>
+      <span>Телефон&nbsp;*</span>
+      <input type="tel" name="phone" required autocomplete="tel" placeholder="+7 900 000-00-00">
+    </label>
+    <label>
+      <span>Комментарий</span>
+      <textarea name="comment" rows="3" placeholder="Вопрос или пожелание"></textarea>
+    </label>
+    <label class="lead-consent">
+      <input type="checkbox" name="consent" required>
+      <span>Согласен(а) на&nbsp;обработку персональных данных в&nbsp;соответствии с&nbsp;<a href="privacy/" target="_blank" rel="noopener">Политикой конфиденциальности</a></span>
+    </label>
+    <button class="btn btn-primary" type="submit">Отправить заявку</button>
+  </form>
+  <p class="lead-success" role="status" aria-live="polite" hidden>Так выглядит успешная отправка на&nbsp;боевом сайте: «Спасибо! Заявка принята». Здесь, в&nbsp;портфолио-копии, заявка никуда не&nbsp;ушла.</p>
+</dialog>
+
+<script src="assets/vendor/glightbox/glightbox.min.js"></script>
+<script>
+  // Лайтбокс: все фото страницы — одна галерея, полный кадр без обрезки
+  GLightbox({ selector: '.glightbox' });
+
+  // Год в копирайте: в разметке зашит статичный 2026, при загрузке обновляем на текущий
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Мобильное меню
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', (e) => {
+    if (e.target.matches('a')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Видео «Печь в работе»: первый клик в любом месте кадра запускает ролик,
+  // дальше управление у нативных controls (клики по ним не должны сюда попадать — once)
+  const videoFrame = document.querySelector('.video-frame');
+  videoFrame.addEventListener('click', () => {
+    const video = videoFrame.querySelector('video');
+    videoFrame.classList.add('started');
+    video.controls = true;
+    video.play();
+  }, { once: true });
+
+  // Форма заявки — демо-режим портфолио-копии: браузер валидирует поля, но данные
+  // никуда не уходят и нигде не сохраняются. В боевой версии сабмит отправляется
+  // fetch-ом на PHP-обработчик, который письмом уведомляет владельца о заявке.
+  const leadModal = document.getElementById('lead-modal');
+  const leadForm = leadModal.querySelector('.lead-form');
+  const leadSuccess = leadModal.querySelector('.lead-success');
+  const leadSubmit = leadForm.querySelector('button[type="submit"]');
+
+  document.querySelectorAll('[data-lead]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      leadForm.reset();
+      leadForm.hidden = false;
+      leadSuccess.hidden = true;
+      leadModal.showModal();
+    });
+  });
+  leadModal.querySelector('[data-lead-close]').addEventListener('click', () => leadModal.close());
+  leadModal.addEventListener('click', (e) => {
+    // клик по подложке (вне рамки диалога) закрывает форму
+    const r = leadModal.getBoundingClientRect();
+    const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+    if (!inside) leadModal.close();
+  });
+  leadForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    // короткая пауза имитирует сетевой запрос — чтобы состояние кнопки выглядело как на боевом сайте
+    const originalText = leadSubmit.textContent;
+    leadSubmit.disabled = true;
+    leadSubmit.textContent = 'Отправка…';
+    setTimeout(() => {
+      leadSubmit.disabled = false;
+      leadSubmit.textContent = originalText;
+      leadForm.hidden = true;
+      leadSuccess.hidden = false;
+      leadForm.reset();
+    }, 600);
+  });
+
+  // Точечный scroll-reveal: только заголовки секций и ключевые вставки
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      }
+    }, { threshold: 0.01, rootMargin: '9999px 0px -8% 0px' });
+    document.querySelectorAll('.reveal, .reveal-group').forEach((el) => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal, .reveal-group').forEach((el) => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>

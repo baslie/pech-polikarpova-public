@@ -1,0 +1,7 @@
+# Артефакты браузерных MCP-инструментов (Playwright / Claude in Chrome)
+.playwright-mcp/
+
+# Системное
+.DS_Store
+Thumbs.db
+desktop.ini
